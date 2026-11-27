@@ -6,10 +6,10 @@ A API retornou o código 200 e transformou a recomendação em um texto mais cur
 
 Texto original:
 
-> Recomenda-se rastreamento mamográfico anual devido ao histórico familiar de câncer de mama em parente de primeiro grau.
+ Recomenda-se rastreamento mamográfico anual devido ao histórico familiar de câncer de mama em parente de primeiro grau.
 
 Resposta da API:
 
-> Faça mamografia todo ano. Isso é importante porque alguém da sua família tem câncer de mama. Assim você pode descobrir cedo se algo acontecer.
+ Faça mamografia todo ano. Isso é importante porque alguém da sua família tem câncer de mama. Assim você pode descobrir cedo se algo acontecer.
 
 A chave de acesso ficou fora do código.
